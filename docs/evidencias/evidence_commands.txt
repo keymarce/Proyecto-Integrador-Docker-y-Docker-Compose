@@ -1,0 +1,7 @@
+EVIDENCIAS DE COMANDOS
+
+1) docker build -t parcial-api .
+2) docker run -d -p 3000:3000 --name parcial_api_local parcial-api
+3) curl http://localhost:3000/
+4) docker compose up -d --build
+5) docker volume ls
